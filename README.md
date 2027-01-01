@@ -9,7 +9,21 @@ Pobierz najnowszą wersję: **[Releases](https://github.com/shian1000/MiniRage-r
 
 ## Steam Deck i Linux
 
-Potrzebny jest 64-bitowy Linux (x86_64). Nic nie trzeba instalować.
+Potrzebny jest 64-bitowy Linux (x86_64).
+
+**Z instalatorem**, który dodaje grę do biblioteki Steama razem z okładką:
+
+1. Na Steam Decku przejdź do trybu pulpitu.
+2. Pobierz [MiniRage-installer.desktop](https://github.com/shian1000/MiniRage-releases/releases/latest/download/MiniRage-installer.desktop) i kliknij go dwa razy. Gdy system zapyta, pozwól go uruchomić.
+3. Steam zamknie się na chwilę i włączy ponownie. MiniRage jest wtedy w bibliotece, także w trybie gry.
+
+Gra trafia do `~/Games/MiniRage`. Usuwa ją „Odinstaluj MiniRage” w menu pulpitu; zapisy gry zostają. Jeśli plik nie chce się uruchomić, wpisz w Konsoli:
+
+```bash
+curl -fsSL https://github.com/shian1000/MiniRage-releases/releases/latest/download/install.sh | bash
+```
+
+**Bez instalatora:**
 
 1. Na Steam Decku przejdź do trybu pulpitu.
 2. Pobierz plik `…-linux-x86_64.tar.gz` i rozpakuj go. Powstanie folder `MiniRage`. Wszystko, co w nim jest, musi zostać razem.
@@ -56,7 +70,21 @@ Download the newest version: **[Releases](https://github.com/shian1000/MiniRage-
 
 ### Steam Deck and Linux
 
-You need a 64-bit Linux (x86_64). Nothing has to be installed.
+You need a 64-bit Linux (x86_64).
+
+**With the installer**, which adds the game with its cover to the library of Steam:
+
+1. On the Steam Deck, switch to Desktop Mode.
+2. Download [MiniRage-installer.desktop](https://github.com/shian1000/MiniRage-releases/releases/latest/download/MiniRage-installer.desktop) and double-click it. Allow running it when the system asks.
+3. Steam closes for a moment and starts again. MiniRage is then in the library, in Gaming Mode too.
+
+The game goes to `~/Games/MiniRage`. "Odinstaluj MiniRage" in the menu of the desktop removes it; saved games stay. The installer speaks Polish. If the file does not start, type in Konsole:
+
+```bash
+curl -fsSL https://github.com/shian1000/MiniRage-releases/releases/latest/download/install.sh | bash
+```
+
+**Without the installer:**
 
 1. On the Steam Deck, switch to Desktop Mode.
 2. Download `…-linux-x86_64.tar.gz` and unpack it. You get a folder `MiniRage`. Keep everything in it together.
