@@ -12,11 +12,12 @@ Pobierz najnowszą wersję: **[Releases](https://github.com/shian1000/MiniRage-r
 Potrzebny jest 64-bitowy Linux (x86_64). Nic nie trzeba instalować.
 
 1. Na Steam Decku przejdź do trybu pulpitu.
-2. Pobierz plik `…-linux-x86_64.tar.gz` i rozpakuj go. Powstanie folder `MiniRage`. Plik `minirage` musi zostać razem z folderem `data`.
-3. Uruchom `minirage`. Jeśli nic się nie dzieje, zaznacz we właściwościach pliku, że można go uruchamiać.
-4. Żeby grać w trybie gry na Steam Decku: w Steamie wybierz „Dodaj grę” → „Dodaj grę spoza Steam” i wskaż `minirage`.
+2. Pobierz plik `…-linux-x86_64.tar.gz` i rozpakuj go. Powstanie folder `MiniRage`. Wszystko, co w nim jest, musi zostać razem.
+3. Uruchom `launcher`. Jeśli nic się nie dzieje, zaznacz we właściwościach pliku, że można go uruchamiać.
+4. Żeby grać w trybie gry na Steam Decku: w Steamie wybierz „Dodaj grę” → „Dodaj grę spoza Steam” i wskaż `launcher`.
 
-Aktualizacja: usuń stary folder `MiniRage` i rozpakuj nowy. Zapis gry jest osobno, w `~/.local/share/MiniRage/`.
+Aktualizacja: `launcher` przy każdym starcie szuka nowej wersji, ściąga ją i od razu uruchamia grę. Przycisk B (albo Esc) to pomija. Folder z grą musi pozwalać na zapis.
+Plik `minirage` uruchamia samą grę, bez szukania. Zapis gry jest osobno, w `~/.local/share/MiniRage/`.
 
 ## New Nintendo 3DS
 
@@ -44,7 +45,7 @@ Aktualizacja: podmień plik. Zapis gry jest na karcie, w `/3ds/MiniRage/`.
 
 F11 przełącza pełny ekran. Zapis gry jest w menu pauzy. Nowsza wersja może nie wczytać starszego zapisu.
 
-Plik `logs/pady.log` obok gry na Linuksie opisuje podłączone pady. Gra nigdzie niczego nie wysyła.
+Plik `logs/pady.log` obok gry na Linuksie opisuje podłączone pady. Gra nie łączy się z siecią; `launcher` tylko sprawdza i ściąga wydania z GitHuba.
 
 ## English
 
@@ -58,11 +59,12 @@ Download the newest version: **[Releases](https://github.com/shian1000/MiniRage-
 You need a 64-bit Linux (x86_64). Nothing has to be installed.
 
 1. On the Steam Deck, switch to Desktop Mode.
-2. Download `…-linux-x86_64.tar.gz` and unpack it. You get a folder `MiniRage`. Keep `minirage` together with the folder `data`.
-3. Start `minirage`. If nothing happens, allow running it in the properties of the file.
-4. To play in Gaming Mode: in Steam choose "Add a Game" → "Add a Non-Steam Game" and pick `minirage`.
+2. Download `…-linux-x86_64.tar.gz` and unpack it. You get a folder `MiniRage`. Keep everything in it together.
+3. Start `launcher`. If nothing happens, allow running it in the properties of the file.
+4. To play in Gaming Mode: in Steam choose "Add a Game" → "Add a Non-Steam Game" and pick `launcher`.
 
-To update, delete the old folder `MiniRage` and unpack the new one. The saved game is elsewhere, in `~/.local/share/MiniRage/`.
+Updates: at every start `launcher` looks for a newer version, downloads it and then starts the game. B (or Esc) skips that. The folder of the game has to be writable.
+`minirage` starts the game alone, without looking. The saved game is elsewhere, in `~/.local/share/MiniRage/`.
 
 ### New Nintendo 3DS
 
@@ -90,7 +92,7 @@ To update, replace the file. The saved game is on the card, in `/3ds/MiniRage/`.
 
 F11 switches fullscreen. Save the game in the pause menu. A newer version may not load an older saved game.
 
-On Linux `logs/pady.log` beside the game describes the connected gamepads. The game sends nothing anywhere.
+On Linux `logs/pady.log` beside the game describes the connected gamepads. The game does not use the network; `launcher` only looks for releases on GitHub and downloads them.
 
 ## Licencje / Licences
 
